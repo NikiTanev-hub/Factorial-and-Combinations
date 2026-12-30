@@ -1,2 +1,2 @@
 # Factoriаl-and-Combinations
-Static classes, Factoriel, Combinations and Circumference
+Static classes, Factoriаl, Combinations and Circumference
